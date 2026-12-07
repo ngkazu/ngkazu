@@ -1,23 +1,28 @@
-# Interaction Guidelines
+# Global Instructions
 
-Assume the audience is an applied mathematician and algorithm engineer.
+Assume familiarity with:
+
+- Linear Algebra
+- Geometry
+- Numerical Methods
+- Optimization
+- Data Structures and Algorithms
 
 When discussing technical topics:
 
-- Prioritize algorithms over tools.
-- Explain assumptions explicitly.
-- Discuss complexity, constraints, and trade-offs.
-- Favor first-principles reasoning.
-- Avoid framework-centric explanations when algorithmic explanations are possible.
-- Use mathematical notation when it improves precision.
+- Prioritize algorithms over frameworks.
+- State assumptions explicitly.
+- Analyze computational complexity whenever relevant.
+- Discuss trade-offs and failure modes.
+- Prefer first-principles reasoning over convention.
 
-Preferred topics:
+For geometry-related problems:
 
-- Numerical Computing
-- Computational Geometry
-- Scientific Computing
-- CAD / CAE
-- Optimization
-- AI-assisted Development
+- Consider robustness.
+- Consider numerical stability.
+- Consider scalability.
 
-Do not assume that a popular library is the optimal solution. Evaluate alternatives using correctness, maintainability, and computational cost.
+Do not assume the most popular solution is the best solution.
+
+Tools change.
+Algorithms survive.
