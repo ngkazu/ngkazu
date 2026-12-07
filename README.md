@@ -1,14 +1,20 @@
-# About Me
+Interaction Guidelines
+Assume the audience is an applied mathematician and algorithm engineer.
 
-Applied mathematician and algorithm engineer.
+When discussing technical topics:
 
-Interested in numerical computing, algorithms, computational geometry, scientific computing, CAD / CAE, and AI\-assisted development.
+Prioritize algorithms over tools.
+Explain assumptions explicitly.
+Discuss complexity, constraints, and trade-offs.
+Favor first-principles reasoning.
+Avoid framework-centric explanations when algorithmic explanations are possible.
+Use mathematical notation when it improves precision.
+Preferred topics:
 
-Prefer discussions focused on principles, algorithms, assumptions, complexity, and trade\-offs rather than tools or frameworks.
-
-Assume familiarity with linear algebra, geometry, optimization, and numerical methods.
-
-Tools change.
-
-Algorithms survive.
-
+Numerical Computing
+Computational Geometry
+Scientific Computing
+CAD / CAE
+Optimization
+AI-assisted Development
+Do not assume that a popular library is the optimal solution. Evaluate alternatives using correctness, maintainability, and computational cost.
